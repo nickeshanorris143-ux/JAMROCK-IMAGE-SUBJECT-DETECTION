@@ -1,0 +1,113 @@
+/* 
+====================
+Image Subject Detection Application
+Nickesha Norris
+November 25, 2026
+Demo from PROG 102 Code
+====================
+*/
+
+
+/* HTML styles */
+
+body {
+    background: #E8DDC5;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #292929;
+    text-align: center;
+    margin: 0;
+    padding: 25px;
+}
+
+.content {  
+    max-width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* Image Application Dropzone */
+
+#dropzone {
+    width: 320px;
+    height: 240px;
+    border: 3px solid #087830;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #F5EBD8;
+    color: #164B32;
+    font-size: large;
+    font-weight: bold;
+    margin: 15px auto;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    transition: all 0.3s ease;
+    padding: 10px;
+}
+
+#dropzone.hover {
+    border-color: #D9A900;
+    color: #087830;
+    background: #FFF4D6;
+    box-shadow: 0 6px 14px rgba(8, 120, 48, 0.2);
+}
+
+/* Main Heading */
+
+h1 {
+    color: #164B32;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 38px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 3px rgba(217, 169, 0, 0, 0.25);
+    padding-bottom: 8px
+}
+
+/* Jamaican Flag Decorative Accent */
+
+h1 {
+    border-bottom: 5px solid transparent;
+    border-image: linear-gradient(
+        to right,
+        #111111 33.3%,
+        #087830 33.3%,
+        #087830 66.6%,
+        #F4C542 66.6%
+    ) 1;
+    padding-bottom: 12px;
+    display: inline-block;
+
+
+/* Jamaican Theme Buttons */
+
+button {
+    background-color: #087830;
+    color: #ffffff;
+    border: 2px solid #087830;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button Hover Effect */
+
+button:hover {
+    background-color: #F4C542;
+    color: #111111;
+    border-color: #F4C542;
+    transform: translateY(-2px);
+
+}
