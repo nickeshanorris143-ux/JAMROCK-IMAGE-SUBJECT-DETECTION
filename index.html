@@ -1,0 +1,28 @@
+<!--
+Image Subject Detection Application
+Nickesha Norris
+November 25,2026
+Demo from PROG 102 Code
+-->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title> Jamrock Image Subject Detection</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.14.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@2.1.0"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="content">
+<h1>Jamrock Image Subject Detection</h1>
+
+<div id="dropzone">Drop image yah suh or click to look up</div>
+<input type="file" id="imageInput" accept="image/*" style="display:none;">
+<img id="preview" width="300" style="display:none; margin-top:10px;">
+<p id="result">Model a load ... </p>
+<div id="progressContainer"><div id="progressBar"></div></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
